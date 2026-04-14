@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Money Management</title>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="nav-container">
+        <a href="home.html" class="logo">
+            <i class="ph ph-trend-up"></i>
+            Money<span>Manager.</span>
+        </a>
+        <ul class="nav-links">
+            <li id="dynamic-greeting-container"></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="savings.html" class="active">Savings Calculator</a></li>
+            <li><a href="investments.html">Investments</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="logout.php" class="btn-logout">Logout</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="container">
+    <div class="glass-card animate-on-scroll">
+        <h1 style="margin-bottom: 1rem;">Savings Strategist <span class="gradient-text">50/30/20</span></h1>
+        <p style="color: var(--text-muted); max-width: 700px; margin-bottom: 2rem;">
+            The 50/30/20 rule is a simple, effective budgeting framework. 
+            It allocates 50% of your income to needs, 30% to wants, and 20% to savings or debt payoff. 
+            Calculated on your monthly after-tax income.
+        </p>
+
+        <div class="grid-2" style="align-items: start;">
+            <!-- Input Form -->
+            <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); padding: 2rem; border-radius: 15px;">
+                <div class="form-group">
+                    <label style="font-size: 1.1rem;"><i class="ph-fill ph-currency-dollar"></i> Enter Your Annual After-Tax Salary</label>
+                    <input type="number" id="annual-salary" placeholder="e.g., 60000" min="1" step="any" style="font-size: 1.2rem; padding: 1.2rem;">
+                </div>
+                <button id="calculate-btn" class="btn btn-primary" style="margin-top: 1rem;">Analyze Budget</button>
+            </div>
+
+            <!-- Results display -->
+            <div id="results-pane" style="display: none; background: rgba(0,0,0,0.2); border: 1px solid var(--accent-primary); padding: 2rem; border-radius: 15px;">
+                <h3 style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">Your Monthly Blueprint</h3>
+                
+                <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    
+                    <div>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                            <span style="color: var(--text-muted);"><span style="display:inline-block; width:12px; height:12px; background:#10b981; border-radius:3px; margin-right:8px;"></span>Needs (50%)</span>
+                            <strong id="res-needs" style="font-size: 1.2rem;">₹0.00</strong>
+                        </div>
+                        <p style="font-size: 0.85rem; color: #64748b;">Housing, groceries, utilities, insurance, minimum debt payments.</p>
+                    </div>
+
+                    <div>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                            <span style="color: var(--text-muted);"><span style="display:inline-block; width:12px; height:12px; background:#3b82f6; border-radius:3px; margin-right:8px;"></span>Wants (30%)</span>
+                            <strong id="res-wants" style="font-size: 1.2rem;">₹0.00</strong>
+                        </div>
+                        <p style="font-size: 0.85rem; color: #64748b;">Dining out, entertainment, hobbies, travel, subscriptions.</p>
+                    </div>
+
+                    <div>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                            <span style="color: var(--text-muted);"><span style="display:inline-block; width:12px; height:12px; background:#f59e0b; border-radius:3px; margin-right:8px;"></span>Savings (20%)</span>
+                            <strong id="res-savings" style="font-size: 1.2rem;">₹0.00</strong>
+                        </div>
+                        <p style="font-size: 0.85rem; color: #64748b;">Emergency fund, investments, extra debt payoff.</p>
+                    </div>
+
+                </div>
+
+                <!-- Emergency Fund Section -->
+                <div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px dashed var(--border-color);">
+                    <h4 style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;"><i class="ph-fill ph-shield-check" style="color:var(--accent-primary)"></i> Emergency Fund Target</h4>
+                    <div id="res-emergency"></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

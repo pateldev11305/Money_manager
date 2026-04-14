@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Money Management</title>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="nav-container">
+        <a href="home.html" class="logo">
+            <i class="ph ph-trend-up"></i>
+            Money<span>Manager.</span>
+        </a>
+        <ul class="nav-links">
+            <li id="dynamic-greeting-container"></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="savings.html">Savings Calculator</a></li>
+            <li><a href="investments.html" class="active">Investments</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="logout.php" class="btn-logout">Logout</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="container">
+    
+    <div class="glass-card animate-on-scroll" style="margin-bottom: 3rem; text-align: center;">
+        <h1 style="font-size: 3rem; margin-bottom: 1rem;">The Art of <span class="gradient-text">Investing</span></h1>
+        <p style="font-size: 1.2rem; color: var(--text-muted); max-width: 800px; margin: 0 auto;">
+            Saving money is playing defense; investing is playing offense. To build true wealth, you must put your money to work. Let's explore the vehicles that power wealth creation.
+        </p>
+    </div>
+
+    <!-- How much to invest -->
+    <div class="glass-card animate-on-scroll" style="margin-bottom: 3rem;">
+        <h2 style="margin-bottom: 1rem;"><i class="ph-fill ph-target" style="color: var(--accent-secondary);"></i> How Much Should You Invest?</h2>
+        <p style="color: var(--text-muted); margin-bottom: 1rem;">
+            From the 50/30/20 rule, the targeted "Savings" portion is 20%. Ideally, once your emergency fund is fully funded (3-6 months of expenses), this entire 20% should be redirected into investments.
+        </p>
+        <p style="color: var(--text-muted);">
+            If you want to accelerate your wealth building, many experts recommend trying to push your underlying savings rate to <strong>25% or even 30%</strong> as your income grows, while avoiding "lifestyle creep" (spending more just because you make more).
+        </p>
+    </div>
+
+    <h2 class="animate-on-scroll" style="margin-bottom: 1.5rem; text-align: center; font-size: 2.2rem;">Investment Vehicles Explained</h2>
+
+    <div style="display: flex; flex-direction: column; gap: 2rem;">
+
+        <!-- Stocks -->
+        <div class="glass-card animate-on-scroll" style="padding: 2.5rem; border-left: 4px solid #3b82f6;">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                <div style="background: rgba(59, 130, 246, 0.2); padding: 1rem; border-radius: 50%;"><i class="ph-fill ph-chart-line-up" style="font-size: 2rem; color: #3b82f6;"></i></div>
+                <h3 style="font-size: 1.8rem;">Stocks (Equities)</h3>
+            </div>
+            <p style="color: var(--text-muted); margin-bottom: 1rem;">
+                When you buy a stock, you are buying a fractional ownership piece of a publicly traded company. If the company grows and becomes more profitable, the value of your piece increases.
+            </p>
+            <ul style="color: var(--text-muted); margin-left: 1.5rem; line-height: 1.8;">
+                <li><strong>Risk Level:</strong> High (in the short term), but historically offers the highest returns over decades.</li>
+                <li><strong>Best For:</strong> Long-term growth (10+ years horizontals).</li>
+                <li><strong>Why?</strong> Beating inflation aggressively.</li>
+            </ul>
+        </div>
+
+        <!-- Mutual Funds & SIP -->
+        <div class="glass-card animate-on-scroll" style="padding: 2.5rem; border-left: 4px solid var(--accent-primary);">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                <div style="background: rgba(16, 185, 129, 0.2); padding: 1rem; border-radius: 50%;"><i class="ph-fill ph-chart-pie-slice" style="font-size: 2rem; color: var(--accent-primary);"></i></div>
+                <h3 style="font-size: 1.8rem;">Mutual Funds & Index Funds (via SIP)</h3>
+            </div>
+            <p style="color: var(--text-muted); margin-bottom: 1rem;">
+                Instead of picking individual stocks, a mutual fund pools money from many investors to buy a diversified portfolio of stocks or bonds. An Index Fund specifically tracks a market index (like the S&P 500).
+            </p>
+            <p style="color: var(--text-muted); margin-bottom: 1rem;">
+                <strong>SIP (Systematic Investment Plan)</strong> is a powerful strategy where you invest a fixed amount regularly (e.g., monthly). This averages out the cost of purchase over time (Rupee/Dollar Cost Averaging) and removes the stress of timing the market.
+            </p>
+            <ul style="color: var(--text-muted); margin-left: 1.5rem; line-height: 1.8;">
+                <li><strong>Risk Level:</strong> Medium to High (but safer than individual stocks due to diversification).</li>
+                <li><strong>Best For:</strong> The vast majority of retail investors looking for steady, automated wealth creation.</li>
+            </ul>
+        </div>
+
+        <!-- Gold & Silver -->
+        <div class="glass-card animate-on-scroll" style="padding: 2.5rem; border-left: 4px solid #f59e0b;">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                <div style="background: rgba(245, 158, 11, 0.2); padding: 1rem; border-radius: 50%;"><i class="ph-fill ph-coin" style="font-size: 2rem; color: #f59e0b;"></i></div>
+                <h3 style="font-size: 1.8rem;">Gold, Silver, & Jewelry</h3>
+            </div>
+            <p style="color: var(--text-muted); margin-bottom: 1rem;">
+                Precious metals have been a store of value for millennia. While they don't produce cash flow (like companies do), they are finite assets that historically retain value when fiat currencies lose theirs.
+            </p>
+            <p style="color: var(--text-muted); margin-bottom: 1rem;">
+                Note on Jewelry: Buying physical jewelry incurs "making charges" which you immediately lose upon purchase. It's better for consumption rather than pure investment. For investing, look into Sovereign Gold Bonds, Gold ETFs, or pure bullion.
+            </p>
+            <ul style="color: var(--text-muted); margin-left: 1.5rem; line-height: 1.8;">
+                <li><strong>Risk Level:</strong> Low to Medium.</li>
+                <li><strong>Best For:</strong> Hedging against inflation and economic crises. Keep it to 5-10% of your portfolio.</li>
+            </ul>
+        </div>
+
+        <!-- Fixed Deposits -->
+        <div class="glass-card animate-on-scroll" style="padding: 2.5rem; border-left: 4px solid #8b5cf6;">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                <div style="background: rgba(139, 92, 246, 0.2); padding: 1rem; border-radius: 50%;"><i class="ph-fill ph-bank" style="font-size: 2rem; color: #8b5cf6;"></i></div>
+                <h3 style="font-size: 1.8rem;">Fixed Deposits (FD) & Bonds</h3>
+            </div>
+            <p style="color: var(--text-muted); margin-bottom: 1rem;">
+                You lend your money to a bank or government, and they promise to pay you back with a fixed interest rate over a set period. It offers guaranteed returns, meaning you won't lose your principal amount.
+            </p>
+            <ul style="color: var(--text-muted); margin-left: 1.5rem; line-height: 1.8;">
+                <li><strong>Risk Level:</strong> Very Low.</li>
+                <li><strong>Pros & Cons:</strong> Completely safe, but the interest rate often barely matches or stays just below real inflation, meaning your real wealth doesn't grow fast.</li>
+                <li><strong>Best For:</strong> Capital preservation, extremely short-term goals (1-3 years), or storing your emergency fund.</li>
+            </ul>
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    <div class="container">
+        
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

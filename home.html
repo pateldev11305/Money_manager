@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Money Management</title>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="nav-container">
+        <a href="home.html" class="logo">
+            <i class="ph ph-trend-up"></i>
+            Money<span>Manager.</span>
+        </a>
+        <ul class="nav-links">
+            <li id="dynamic-greeting-container"></li>
+            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="savings.html">Savings Calculator</a></li>
+            <li><a href="investments.html">Investments</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="logout.php" class="btn-logout">Logout</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="container">
+    <div class="glass-card animate-on-scroll" style="margin-bottom: 3rem; text-align: center;">
+        <h1 style="font-size: 3rem; margin-bottom: 1rem;">Welcome to <span class="gradient-text">Freedom.</span></h1>
+        <p style="font-size: 1.2rem; color: var(--text-muted); max-width: 800px; margin: 0 auto;">
+            Money is a tool. When managed correctly, it buys you the ultimate luxury: <strong style="color:white;">freedom</strong>.
+        </p>
+    </div>
+
+    <div class="grid-2">
+        <div class="glass-card animate-on-scroll">
+            <div style="font-size: 2.5rem; color: var(--accent-primary); margin-bottom: 1rem;"><i class="ph-fill ph-money"></i></div>
+            <h2 style="margin-bottom: 1rem;">The Silent Thief: Inflation</h2>
+            <p style="color: var(--text-muted); margin-bottom: 1rem;">
+                If you leave your money sitting in a standard checking account, it is actively losing value. Inflation eats away at purchasing power every single year. A $100 bill from ten years ago buys significantly less today.
+            </p>
+            <p style="color: var(--text-muted);">
+                Managing your money isn't just about accumulating it—it's about protecting it from depreciation through strategic allocation.
+            </p>
+        </div>
+
+        <div class="glass-card animate-on-scroll">
+            <div style="font-size: 2.5rem; color: var(--accent-gold); margin-bottom: 1rem;"><i class="ph-fill ph-plant"></i></div>
+            <h2 style="margin-bottom: 1rem;">How to Stop Depreciation</h2>
+            <ul style="color: var(--text-muted); margin-left: 1.5rem; display: flex; flex-direction: column; gap: 0.8rem;">
+                <li><strong>High-Yield Savings:</strong> As a baseline, hold your liquid cash in a High-Yield Savings Account (HYSA) rather than zero-interest accounts.</li>
+                <li><strong>Invest in Assets:</strong> Equities, real estate, and commodities tend to outpace inflation over the long horizon.</li>
+                <li><strong>Continuous Education:</strong> Your greatest asset is your financial literacy. An informed investor is a protected investor.</li>
+                <li><strong>Diversification:</strong> Never put all your eggs in one basket. Balance your portfolio across different asset classes.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="glass-card animate-on-scroll" style="margin-top: 3rem;">
+        <h2 style="margin-bottom: 1.5rem; text-align: center;">Your Next Steps</h2>
+        <div class="grid-3" style="text-align: center;">
+            <div style="padding: 2rem; background: rgba(255,255,255,0.02); border-radius: 12px; border: 1px solid var(--border-color);">
+                <i class="ph-fill ph-calculator" style="font-size: 2rem; color: var(--accent-primary); margin-bottom: 1rem;"></i>
+                <h3>Plan Budget</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem; margin-bottom: 1rem;">Use the 50/30/20 rule to categorize your income.</p>
+                <a href="savings.html" class="btn btn-primary" style="padding: 0.6rem; font-size: 0.9rem;">Calculator</a>
+            </div>
+            <div style="padding: 2rem; background: rgba(255,255,255,0.02); border-radius: 12px; border: 1px solid var(--border-color);">
+                <i class="ph-fill ph-trend-up" style="font-size: 2rem; color: var(--accent-secondary); margin-bottom: 1rem;"></i>
+                <h3>Invest Wisely</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem; margin-bottom: 1rem;">Learn about stocks, mutual funds, gold, and more.</p>
+                <a href="investments.html" class="btn btn-primary" style="padding: 0.6rem; font-size: 0.9rem;">Explore Assets</a>
+            </div>
+            <div style="padding: 2rem; background: rgba(255,255,255,0.02); border-radius: 12px; border: 1px solid var(--border-color);">
+                <i class="ph-fill ph-book-open" style="font-size: 2rem; color: var(--accent-gold); margin-bottom: 1rem;"></i>
+                <h3>Read our Story</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem; margin-bottom: 1rem;">Understand the mission behind this platform.</p>
+                <a href="about.html" class="btn btn-primary" style="padding: 0.6rem; font-size: 0.9rem;">About Us</a>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

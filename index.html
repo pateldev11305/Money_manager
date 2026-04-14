@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Money Management</title>
+    <!-- Phosphor Icons for modern vector icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container" style="display: flex; justify-content: center; align-items: center; min-height: 80vh;">
+    
+    <div class="auth-container glass-card" style="width: 100%; max-width: 800px; padding: 0; overflow: hidden; display: flex;">
+        
+        <!-- Left Side: Hero / Welcome -->
+        <div class="auth-greeting" style="flex: 1; background: linear-gradient(135deg, rgba(16,185,129,0.1) 0%, rgba(13,148,136,0.2) 100%); padding: 3rem; display: flex; flex-direction: column; justify-content: center; border-right: 1px solid var(--border-color);">
+            <h1 style="font-size: 2.5rem; margin-bottom: 1rem;"><span class="gradient-text">Master Your Money.</span></h1>
+            <p style="color: var(--text-muted); font-size: 1.1rem;">This platform is your personal guide to financial literacy. Learn how to grow your wealth, strategize your income, and beat depreciation.</p>
+        </div>
+
+        <!-- Right Side: Auth Forms -->
+        <div class="auth-forms" style="flex: 1; padding: 3rem; position: relative;">
+            
+            <div id="error-msg" class="msg msg-error" style="display: none;"><i class="ph-fill ph-warning-circle"></i> <span id="error-text"></span></div>
+            <div id="success-msg" class="msg msg-success" style="display: none;"><i class="ph-fill ph-check-circle"></i> <span id="success-text"></span></div>
+
+            <!-- Login Form -->
+            <div id="login-form">
+                <h2 style="margin-bottom: 2rem;">Welcome Back</h2>
+                <form method="POST" action="auth.php" autocomplete="off">
+                    <input type="hidden" name="action" value="login">
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" name="email" required value="" autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" name="password" required value="" autocomplete="new-password">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Sign In</button>
+                </form>
+                <p style="margin-top: 1.5rem; text-align: center; color: var(--text-muted); font-size: 0.9rem;">
+                    Don't have an account? <a href="#" id="show-register" style="color: var(--accent-primary); text-decoration: none;">Create one</a>
+                </p>
+            </div>
+
+            <!-- Register Form -->
+            <div id="register-form" style="display: none;">
+                <h2 style="margin-bottom: 2rem;">Create Account</h2>
+                <form method="POST" action="auth.php" autocomplete="off">
+                    <input type="hidden" name="action" value="register">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" name="name" required value="" autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" name="email" required value="" autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" name="password" required minlength="6" value="" autocomplete="new-password">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Sign Up</button>
+                </form>
+                <p style="margin-top: 1.5rem; text-align: center; color: var(--text-muted); font-size: 0.9rem;">
+                    Already have an account? <a href="#" id="show-login" style="color: var(--accent-primary); text-decoration: none;">Sign in</a>
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    <div class="container">
+        
+    </div>
+</footer>
+
+<script>
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.has('error')) {
+        document.getElementById('error-msg').style.display = 'block';
+        document.getElementById('error-text').innerText = urlParams.get('error');
+    }
+    if (urlParams.has('success')) {
+        document.getElementById('success-msg').style.display = 'block';
+        document.getElementById('success-text').innerText = urlParams.get('success');
+    }
+
+    document.getElementById('show-register').addEventListener('click', (e) => {
+        e.preventDefault();
+        document.getElementById('login-form').style.display = 'none';
+        document.getElementById('register-form').style.display = 'block';
+        document.getElementById('error-msg').style.display = 'none';
+        document.getElementById('success-msg').style.display = 'none';
+    });
+    document.getElementById('show-login').addEventListener('click', (e) => {
+        e.preventDefault();
+        document.getElementById('register-form').style.display = 'none';
+        document.getElementById('login-form').style.display = 'block';
+        document.getElementById('error-msg').style.display = 'none';
+        document.getElementById('success-msg').style.display = 'none';
+    });
+</script>
+<script src="script.js"></script>
+</body>
+</html>
